@@ -554,7 +554,7 @@ p { color: var(--color-text-muted); line-height: 1.75; }
 .hero-photo-bg {
   position: absolute;
   inset: 0;
-  background-image: url('../assets/hero_workspace.png');
+  background-image: url('../assets/hero_workspace.webp');
   background-size: cover;
   background-position: center 30%;
   background-repeat: no-repeat;
@@ -2672,7 +2672,7 @@ p { color: var(--color-text-muted); line-height: 1.75; }
 .cta-banner-photo {
   position: absolute;
   inset: 0;
-  background-image: url('../assets/consultation.png');
+  background-image: url('../assets/consultation.webp');
   background-size: cover;
   background-position: center;
   opacity: 0.08;
@@ -3189,5 +3189,3 @@ p { color: var(--color-text-muted); line-height: 1.75; }
   .process-step,
   .why-card { padding: var(--space-lg); }
 }
-
-
