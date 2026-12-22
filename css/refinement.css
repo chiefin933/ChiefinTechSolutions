@@ -271,3 +271,7 @@ a,button,input,select,textarea { -webkit-tap-highlight-color: transparent; }
   html { scroll-behavior: auto; }
   *,*::before,*::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Approved CTS identity, December 2026. */
+.cts-footer-logo { display: block; width: 280px; max-width: 100%; aspect-ratio: 1.5; overflow: hidden; border-radius: 8px; margin-bottom: 18px; background: #080f1b; }
+.cts-footer-logo img { display: block; width: 100%; height: auto; transform: translateY(-18%); }
