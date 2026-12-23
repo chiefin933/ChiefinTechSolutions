@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chiefin-tech-solutions.vercel.app/sitemap.xml
